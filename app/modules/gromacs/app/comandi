@@ -1,0 +1,4 @@
+./run.sh
+devmode? ->N
+modulo? -> gromacs 
+micromamba run -n openmm  python ./app/scripts/parametrize_ligand.py prost_canc crest_vina --workers 4 incollla con Ctrl+shift+V
